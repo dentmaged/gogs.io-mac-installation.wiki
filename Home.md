@@ -1,4 +1,6 @@
-Welcome to the gogs.io Mac installation tutorial!
+Welcome to the unofficial gogs.io Mac installation tutorial!
+
+Here is the script:
 
 ```
 mkdir -p ~/services
