@@ -5,9 +5,9 @@ Here is the script:
 ```
 mkdir -p ~/services
 cd ~/services
-wget http://gogs.dn.qbox.me/gogs_v0.6.0_darwin_amd64.zip
-unzip gogs_v0.6.0_darwin_amd64.zip
-rm -r gogs_v0.6.0_darwin_amd64.zip
+wget https://github.com/gogits/gogs/releases/download/v0.6.1/darwin_amd64.zip
+unzip darwin_amd64.zip
+rm -r darwin_amd64.zip
 mv gogs/ gogs-update/
 git clone --branch=develop https://github.com/gogits/gogs.git
 cp -pRv gogs-update/ gogs/
