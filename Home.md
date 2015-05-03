@@ -21,6 +21,6 @@ chmod 777 ./gogs
 If this helped you, feel free to star the repository to help spread the word about it!
 
 ## What does this script do?
-This script will create a directory in your user home called ```services```. It will then download Gogs v0.6 and unzip it. Once done, it renames the folder ```gogs``` to be ```gogs-update```. The script will clone the latest development build of gogs. It will merge the two directories and delete the ```gogs-update``` directory. It then will make a directory in ```~/services/gogs``` called ```custom```. In this directory, there is another directory, ```conf```. It will then copy the sample config to the ```custom/conf``` folder. The script then will grant read, write, execute to the script ```gogs```.
+This script will create a directory in your user home called ```services```. It will then download Gogs v0.6.1 and unzip it. Once done, it renames the folder ```gogs``` to ```gogs-update```. The script will clone the latest development build of gogs. It will merge the two directories and delete the ```gogs-update``` directory. It then will make a directory in ```~/services/gogs``` called ```custom```. In this directory, there is another directory, ```conf```. It will then copy the sample config to the ```custom/conf``` folder. The script then will grant read, write, execute to the script ```gogs```.
 
 To run the server, type: ```./gogs web```. Make sure you have configured the server!
